@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(if not exist \"C:\\\\Users\\\\User\\\\Desktop\\\\Hackathon1\\\\history\\\\prompts\\\\constitution\" mkdir \"C:\\\\Users\\\\User\\\\Desktop\\\\Hackathon1\\\\history\\\\prompts\\\\constitution\")"
+    ]
+  }
+}
